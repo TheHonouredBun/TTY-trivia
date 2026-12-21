@@ -1,12 +1,10 @@
 import time, random
-
 print("----------------------------------------------------------------------\n█▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀█\n█░░╦─╦╔╗╦─╔╗╔╗╔╦╗╔╗░░█\n█░░║║║╠─║─║─║║║║║╠─░░█\n█░░╚╩╝╚╝╚╝╚╝╚╝╩─╩╚╝░░█\n█▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄█")
 input("this is a ten question trivia game")
 input("the rules are as follows")
 input("1. you will be prompted with a question and four choices\n2. you must select the NUMBER of one of the choices(Just the number)")
 score = 0
 qnum = 0
-
 lq = [["When was the war of 1812", "1812", "1814", "1700", "1819", "1"],
      ["How long was the hundred year war","100 years","118 years","116 years","129 years","3"],
      ["Who was the leader of Nazi Germany","Adolf Hitler","Stalin","Benito Amilcare Andrea Mussolini","Hideki Tojo","1"],
@@ -17,7 +15,7 @@ lq = [["When was the war of 1812", "1812", "1814", "1700", "1819", "1"],
      ["Peppa Pig is from which country","Canada","United Kingdom","Australia","U.S.A.","2"],
      ["Which of these plays are not credited to Shakespeare","Cymbeline","Troilus and Cressida","Pericles","Antigone","4"],
      ["Which of the following doesn't grow on a tree","Eggplant","Avocado","Pomegranate","Olive","1"],
-     ["Which of these Marvel movies are noot one of the top 10 highest-grossing films of all time","Avengers: Infinity War","Avengers: Endgame","The Avengers","Spiderman: Brand New Day","3"]]
+     ["Which of these Marvel movies are not one of the top 10 highest-grossing films of all time","Avengers: Infinity War","Avengers: Endgame","The Avengers","Spiderman: Brand New Day","3"]]
 #all questions are listed above
 random.shuffle(lq)
 def trivia(q,c1,c2,c3,c4,c):
