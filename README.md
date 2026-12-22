@@ -1,1 +1,7 @@
-<img width="1196" height="962" alt="image" src="https://github.com/user-attachments/assets/b6c8a641-ebdb-4725-92a1-02374d9fdcf5" />
+this is a simple ten question trivia game made for fun.
+Controls:
+  "enter" to advance/confirm
+  type "1" to select choice 1
+  type "2" to select choice 2
+  type "3" to select choice 3
+  type "4" to select choice 4
